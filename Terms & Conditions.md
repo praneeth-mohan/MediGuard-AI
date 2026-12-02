@@ -79,11 +79,3 @@ The provisions of these Terms and Conditions which by their nature should surviv
 ### W. Warranty Disclaimer ("AS IS")
 THE APPLICATION AND ALL CONTENT ARE PROVIDED ON AN **"AS IS"** AND **"AS AVAILABLE"** BASIS WITHOUT WARRANTIES OF ANY KIND, EITHER EXPRESS OR IMPLIED. TO THE FULLEST EXTENT PERMISSIBLE UNDER APPLICABLE LAW, THE CREATORS OF MEDIGUARD AI DISCLAIM ALL WARRANTIES, EXPRESS OR IMPLIED, STATUTORY OR OTHERWISE, INCLUDING BUT NOT LIMITED TO IMPLIED WARRANTIES OF MERCHANTABILITY, NON-INFRINGEMENT OF THIRD PARTIES' RIGHTS, TITLE, ACCURACY, AND FITNESS FOR A PARTICULAR PURPOSE.
 
-
-
-When prompted inside the application, users must acknowledge and accept the following declaration prior to gaining access:
-
-```text
-[x] I have read, understood, and strictly agree to all Terms and Conditions and the Privacy Policy. 
-    I acknowledge that MediGuard AI provides NO medical advice and I assume 100% full legal responsibility 
-    for using this application.
